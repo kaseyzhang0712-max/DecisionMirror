@@ -1,0 +1,92 @@
+{
+  "F1": {
+    "code": "600519.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224764517.PDF",
+    "at": "2025-10-30",
+    "period": "2025-09-30",
+    "title": "贵州茅台 · 2025 年三季报",
+    "checked": "2026-12-16",
+    "sha256": "622935d03b23310dcde1ba3c3d398b130c3fbf73b753fb79fab934999524307a"
+  },
+  "F2": {
+    "code": "600519.SH",
+    "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-17/600519_20260417_9QS4.pdf",
+    "at": "2026-04-17",
+    "period": "2025-12-31",
+    "title": "贵州茅台 · 2025 年年报",
+    "checked": "2026-12-16",
+    "sha256": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288"
+  },
+  "L1": {
+    "code": "601012.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224771207.PDF",
+    "at": "2025-10-31",
+    "period": "2025-09-30",
+    "title": "隆基绿能 · 2025 年三季报",
+    "checked": "2026-12-16",
+    "sha256": "d99272d65b7d83d5b8985b7ff5c47b3441b8efab6eccaff03b3a58647bd8dfbf"
+  },
+  "L2": {
+    "code": "601012.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF",
+    "at": "2026-04-29",
+    "period": "2025-12-31",
+    "title": "隆基绿能 · 2025 年年报",
+    "checked": "2026-12-16",
+    "sha256": "10233740d54740b89dfd772eecac5f04d8fef639489acd3b18b1a35e81bce2c1"
+  },
+  "L3": {
+    "code": "601012.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535067.PDF",
+    "at": "2026-08-31",
+    "period": "2026-06-30",
+    "title": "隆基绿能 · 2026 年半年报",
+    "checked": "2026-12-16",
+    "sha256": "c3bcfa8bcf5cd18df6c008a48382119039eac71fe4273973fa0c8bbe7128f103"
+  },
+  "K1": {
+    "code": "688305.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-25/1219799100.PDF",
+    "at": "2024-04-25",
+    "period": "2023-12-31",
+    "title": "科德数控 · 2023 年报",
+    "checked": "2026-12-16",
+    "sha256": "e6f4bb9609414fc618f27e7589453b59bfb2b7077cfa987db6eeec5b6e49e1c3"
+  },
+  "K2": {
+    "code": "688305.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223366666.PDF",
+    "at": "2025-04-29",
+    "period": "2024-12-31",
+    "title": "科德数控 · 2024 年报",
+    "checked": "2026-12-16",
+    "sha256": "80ab297fab11d27fdc3cee60ad3995988c1d7cb4d858c1984de193982772af1e"
+  },
+  "K3": {
+    "code": "688305.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224738579.PDF",
+    "at": "2025-10-28",
+    "period": "2025-09-30",
+    "title": "科德数控 · 2025 三季报",
+    "checked": "2026-12-16",
+    "sha256": "6db10d36d7a9bc2d014a2049126c3caabc37fc8d3e66526a2b704fee2af12edf"
+  },
+  "K4": {
+    "code": "688305.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-02-14/1224980829.PDF",
+    "at": "2026-02-14",
+    "period": "2025-12-31",
+    "title": "科德数控 · 2025 业绩快报",
+    "checked": "2026-12-16",
+    "sha256": "6e0ab998e128a2118cbc015a02938bbba69b64f181506be824d4584ca63217eb"
+  },
+  "K5": {
+    "code": "688305.SH",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225129157.PDF",
+    "at": "2026-04-21",
+    "period": "2025-12-31",
+    "title": "科德数控 · 2025 年报",
+    "checked": "2026-12-16",
+    "sha256": "8807afeea75322c5625b1920172ee13f102e6c0b643d5ecbc86dd181e3a43173"
+  }
+}
